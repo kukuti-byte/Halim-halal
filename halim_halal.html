@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HALIM HALAL WELDING NIG LTD</title>
+
+<style>
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:#f5f5f5;
+  color:#222;
+}
+
+/* NAVBAR */
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.92);
+  padding:18px;
+  text-align:center;
+  z-index:1000;
+  backdrop-filter:blur(5px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:orange;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  background:linear-gradient(135deg,#050505,#111111,#1b1b1b);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  background:rgba(255,140,0,0.08);
+  border-radius:50%;
+  filter:blur(100px);
+  top:-100px;
+  right:-100px;
+}
+
+.hero-content{
+  position:relative;
+  text-align:center;
+  color:white;
+  max-width:800px;
+  padding:20px;
+  animation:fadeUp 1.5s ease;
+}
+
+.hero-content h1{
+  font-size:55px;
+  margin-bottom:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.hero-line{
+  width:120px;
+  height:4px;
+  background:orange;
+  margin:20px auto;
+  border-radius:5px;
+}
+
+.hero-content p{
+  font-size:20px;
+  color:#ccc;
+  line-height:1.6;
+}
+
+/* BUTTON */
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 28px;
+  background:orange;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:5px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#ff9800;
+  transform:translateY(-3px);
+}
+
+/* SECTIONS */
+
+section{
+  padding:90px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  font-size:35px;
+  margin-bottom:30px;
+}
+
+/* GRID */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* PORTFOLIO */
+
+.gallery img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* CAC */
+
+.cac-box{
+  text-align:center;
+}
+
+.cac-box img{
+  width:320px;
+  max-width:100%;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+/* FORM */
+
+form{
+  max-width:700px;
+  margin:auto;
+}
+
+form input,
+form textarea{
+  width:100%;
+  padding:15px;
+  margin:10px 0;
+  border:1px solid #ddd;
+  border-radius:5px;
+  font-size:16px;
+}
+
+form textarea{
+  min-height:140px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#050505;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  width:60px;
+  height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:28px;
+  box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#quote">Quote</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div class="hero-content">
+
+    <h1>HALIM HALAL WELDING NIG LTD</h1>
+
+    <div class="hero-line"></div>
+
+    <p>
+      Professional Welding • Fabrication • Engineering Excellence
+    </p>
+
+    <a href="#quote" class="btn">Get a Quote</a>
+
+  </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <h2>About Us</h2>
+
+  <p style="text-align:center; line-height:1.8;">
+    HALIM HALAL WELDING NIG LTD is a professional engineering and fabrication company delivering high-quality welding services with precision, durability, and professionalism.
+  </p>
+
+  <p style="text-align:center;">
+    CAC Registration Number: <strong>8084171</strong>
+  </p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+  <h2>Our Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Gate Fabrication</h3>
+      <p>Modern and durable gate welding solutions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Metal Doors</h3>
+      <p>Strong custom metal doors and protectors.</p>
+    </div>
+
+    <div class="card">
+      <h3>Railings</h3>
+      <p>Professional staircase and balcony railings.</p>
+    </div>
+
+    <div class="card">
+      <h3>Custom Projects</h3>
+      <p>Unique welding and fabrication designs.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+  <h2>Our Work</h2>
+
+  <div class="grid gallery">
+
+    <img src="images/halim1.jpg" alt="">
+
+    <img src="images/halim2.jpg" alt="">
+
+    <img src="images/halim3.jpg" alt="">
+
+    <img src="images/halim4.jpg" alt="">
+
+    <img src="images/halim5.jpg" alt="">
+
+    <img src="images/halim6.jpg" alt="">
+
+    <img src="images/halim7.jpg" alt="">
+
+    <img src="images/halim8.jpg" alt="">
+
+    <img src="images/halim9.jpg" alt="">
+
+    <img src="images/halim10.jpg" alt="">
+
+    <img src="images/halim11.jpg" alt="">
+
+    <img src="images/halim12.jpg" alt="">
+
+    <img src="images/halim13.jpg" alt="">
+
+    <img src="images/halim14.jpg" alt="">
+
+    <img src="images/halim15.jpg" alt="">
+
+    <img src="images/halim16.jpg" alt="">
+
+    <img src="images/halim17.jpg" alt="">
+
+    <img src="images/halim18.jpg" alt="">
+
+    <img src="images/halim19.jpg" alt="">
+
+    <img src="images/halim20.jpg" alt="">
+    
+     <img src="images/halim21.jpg">
+
+        <img src="images/halim22.jpg">
+
+         <img src="images/halim23.jpg">
+
+          <img src="images/halim24.jpg">
+
+           <img src="images/halim25.jpg">
+
+            <img src="images/halim26.jpg">
+
+            <img src="images/halim27.jpg" alt="">
+
+            <img src="images/halim28.jpg" alt="">
+
+            <img src="images/halim29.jpg" alt="">
+
+            <img src="images/halim30.jpg" alt="">
+
+            <img src="images/halim31.jpg" alt="">
+
+            <img src="images/halim32.jpg" alt="">
+
+            <img src="images/halim33.jpg" alt="">
+
+            <img src="images/halim34.jpg" alt="">
+
+            <img src="images/halim35.jpg" alt="">
+
+            <img src="images/halim36.jpg" alt="">
+
+            <img src="images/halim37.jpg" alt="">
+
+            <img src="images/halim38.jpg" alt="">
+
+            <img src="images/halim39.jpg" alt="">
+
+            <img src="images/halim40.jpg" alt="">
+
+            <img src="images/halim41.jpg" alt="">
+
+            <img src="images/halim41.jpg" alt="">
+
+            <img src="images/halim42.jpg" alt="">
+
+            <img src="images/halim43.jpg" alt="">
+
+            <img src="images/halim45.jpg" alt="">
+
+            <img src="images/halim46.jpg" alt="">
+
+            <img src="images/halim47.jpg" alt="">
+
+            <img src="images/halim48.jpg" alt="">
+
+            <img src="images/halim49.jpg" alt="">
+
+            <img src="images/halim50.jpg" alt="">
+
+            <img src="images/halim51.jpg" alt="">
+
+            <img src="images/halim52.jpg" alt="">
+
+            <img src="images/halim53.jpg" alt="">
+
+            <img src="images/halim54.jpg" alt="">
+
+            <img src="images/halim55.jpg" alt="">
+
+            <img src="images/halim56.jpg" alt="">
+
+            <img src="images/halim57.jpg" alt="">
+
+            <img src="images/halim58.jpg" alt="">
+
+            <img src="images/halim59.jpg" alt="">
+
+            <img src="images/halim60.jpg" alt="">
+
+            <img src="images/halim61.jpg" alt="">
+
+            <img src="images/halim62.jpg" alt="">
+
+            <img src="images/halim63.jpg" alt="">
+
+            <img src="images/halim64.jpg" alt="">
+
+            <img src="images/halim65.jpg" alt="">
+
+            <img src="images/halim66.jpg" alt="">
+
+            <img src="images/halim67.jpg" alt="">
+
+            <img src="images/halim68.jpg" alt="">
+
+            <img src="images/halim69.jpg" alt="">
+
+            <img src="images/halim70.jpg" alt="">
+
+            <img src="images/halim71.jpg" alt="">
+
+            <img src="images/halim72.jpg" alt="">
+
+            <img src="images/halim73.jpg" alt="">
+
+            <img src="images/halim74.jpg" alt="">
+
+            <img src="images/halim75.jpg" alt="">
+
+            <img src="images/halim76.jpg" alt="">
+
+            <img src="images/halim77.jpg" alt="">
+
+            <img src="images/halim78.jpg" alt="">
+
+            <img src="images/halim79.jpg" alt="">
+
+            <img src="images/halim80.jpg" alt="">
+
+            <img src="images/halim81.jpg" alt="">
+
+            <img src="images/halim82.jpg" alt="">
+
+            <img src="images/halim83.jpg" alt="">
+
+            <img src="images/halim84.jpg" alt="">
+
+            <img src="images/halim85.jpg" alt="">
+
+            <img src="images/halim86.jpg" alt="">
+
+            <img src="images/halim87.jpg" alt="">
+
+            <img src="images/halim88.jpg" alt="">
+
+            <img src="images/halim89.jpg" alt="">
+
+            <img src="images/halim90jpg" alt="">
+
+            <img src="images/halim91.jpg" alt="">
+
+            <img src="images/halim92.jpg" alt="">
+
+            <img src="images/halim93.jpg" alt="">
+
+            <img src="images/halim94.jpg" alt="">
+
+            <img src="images/halim95.jpg" alt="">
+
+            <img src="images/halim96.jpg" alt="">
+
+            <img src="images/halim97.jpg" alt="">
+
+            <img src="images/halim98.jpg" alt="">
+
+            <img src="images/halim99.jpg" alt="">
+
+             <img src="images/halim100.jpg">
+
+  </div>
+
+</section>
+
+<!-- CAC -->
+
+<section>
+
+  <h2>Certification</h2>
+
+  <div class="cac-box">
+
+    <img src="images/Halim_hala_certificate - Copy.jpeg">
+
+    <p>
+      Registered with the Corporate Affairs Commission (CAC)
+    </p>
+
+  </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section id="quote">
+
+  <h2>Request a Quote</h2>
+
+  <form onsubmit="sendWhatsApp(); return false;">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="text" id="phone" placeholder="Phone Number" required>
+
+    <textarea id="message" placeholder="Describe your project"></textarea>
+
+    <button class="btn">Send Request</button>
+
+  </form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+  <h2>Contact Us</h2>
+
+  <p style="text-align:center;">
+    Phone: 09030845747 , 07010706227
+  </p>
+
+  <p style="text-align:center;">
+    Anguwan Sabon Gari, Adjacent Yakab Filling Station, Tungan Maje, FCT
+    Abuja, Nigeria
+  </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>
+    © 2026 HALIM HALAL WELDING NIG LTD
+  </p>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/src234XXXXXXXXXX" class="whatsapp">
+  💬
+</a>
+
+<script>
+
+function sendWhatsApp(){
+
+  var name = document.getElementById("name").value;
+
+  var phone = document.getElementById("phone").value;
+
+  var message = document.getElementById("message").value;
+
+  var url = "https://wa.me/234XXXXXXXXXX?text="
+  + "Name: " + name + "%0a"
+  + "Phone: " + phone + "%0a"
+  + "Project: " + message;
+
+  window.open(url, '_blank');
+}
+
+</script>
+
+</body>
+</html>
